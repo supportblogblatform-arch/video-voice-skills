@@ -1,0 +1,650 @@
+[
+  {
+    "id": "001-production-brief",
+    "name_ar": "موجز إنتاج",
+    "track": "01-planning",
+    "path": "01-planning.md#001-production-brief"
+  },
+  {
+    "id": "002-audience-profile",
+    "name_ar": "وصف الجمهور",
+    "track": "01-planning",
+    "path": "01-planning.md#002-audience-profile"
+  },
+  {
+    "id": "003-format-choice",
+    "name_ar": "اختيار قالب الفيديو",
+    "track": "01-planning",
+    "path": "01-planning.md#003-format-choice"
+  },
+  {
+    "id": "004-runtime-budget",
+    "name_ar": "توزيع مدة الفيديو",
+    "track": "01-planning",
+    "path": "01-planning.md#004-runtime-budget"
+  },
+  {
+    "id": "005-shot-list",
+    "name_ar": "إعداد قائمة لقطات",
+    "track": "01-planning",
+    "path": "01-planning.md#005-shot-list"
+  },
+  {
+    "id": "006-asset-inventory",
+    "name_ar": "جرد مواد الإنتاج",
+    "track": "01-planning",
+    "path": "01-planning.md#006-asset-inventory"
+  },
+  {
+    "id": "007-production-calendar",
+    "name_ar": "جدولة مراحل الإنتاج",
+    "track": "01-planning",
+    "path": "01-planning.md#007-production-calendar"
+  },
+  {
+    "id": "008-continuity-plan",
+    "name_ar": "ضبط الاستمرارية",
+    "track": "01-planning",
+    "path": "01-planning.md#008-continuity-plan"
+  },
+  {
+    "id": "009-claim-map",
+    "name_ar": "خريطة الادعاءات",
+    "track": "01-planning",
+    "path": "01-planning.md#009-claim-map"
+  },
+  {
+    "id": "010-hook-writing",
+    "name_ar": "صياغة افتتاحية",
+    "track": "02-writing",
+    "path": "02-writing.md#010-hook-writing"
+  },
+  {
+    "id": "011-narration-script",
+    "name_ar": "كتابة تعليق صوتي",
+    "track": "02-writing",
+    "path": "02-writing.md#011-narration-script"
+  },
+  {
+    "id": "012-av-script",
+    "name_ar": "كتابة نص متزامن مع الصورة",
+    "track": "02-writing",
+    "path": "02-writing.md#012-av-script"
+  },
+  {
+    "id": "013-scene-beats",
+    "name_ar": "تقسيم المشهد",
+    "track": "02-writing",
+    "path": "02-writing.md#013-scene-beats"
+  },
+  {
+    "id": "014-transitions-in-script",
+    "name_ar": "كتابة انتقالات بين الفقرات",
+    "track": "02-writing",
+    "path": "02-writing.md#014-transitions-in-script"
+  },
+  {
+    "id": "015-natural-numbers",
+    "name_ar": "تهيئة الأرقام للنطق",
+    "track": "02-writing",
+    "path": "02-writing.md#015-natural-numbers"
+  },
+  {
+    "id": "016-bilingual-script",
+    "name_ar": "إعداد نص ثنائي اللغة",
+    "track": "02-writing",
+    "path": "02-writing.md#016-bilingual-script"
+  },
+  {
+    "id": "017-viewer-action",
+    "name_ar": "كتابة خاتمة ودعوة للفعل",
+    "track": "02-writing",
+    "path": "02-writing.md#017-viewer-action"
+  },
+  {
+    "id": "018-revision-table",
+    "name_ar": "مراجعة النص قبل التسجيل",
+    "track": "02-writing",
+    "path": "02-writing.md#018-revision-table"
+  },
+  {
+    "id": "019-voice-brief",
+    "name_ar": "تحديد نوع الصوت الاصطناعي",
+    "track": "03-voice",
+    "path": "03-voice.md#019-voice-brief"
+  },
+  {
+    "id": "020-voice-audition",
+    "name_ar": "مقارنة أصوات اصطناعية",
+    "track": "03-voice",
+    "path": "03-voice.md#020-voice-audition"
+  },
+  {
+    "id": "021-tts-chunking",
+    "name_ar": "تجزئة النص للتوليد",
+    "track": "03-voice",
+    "path": "03-voice.md#021-tts-chunking"
+  },
+  {
+    "id": "022-pronunciation-lexicon",
+    "name_ar": "قاموس نطق للمحرك الصوتي",
+    "track": "03-voice",
+    "path": "03-voice.md#022-pronunciation-lexicon"
+  },
+  {
+    "id": "023-ssml-pauses",
+    "name_ar": "الوقف والنبر في SSML",
+    "track": "03-voice",
+    "path": "03-voice.md#023-ssml-pauses"
+  },
+  {
+    "id": "024-arabic-diacritics",
+    "name_ar": "ضبط التشكيل للنطق العربي",
+    "track": "03-voice",
+    "path": "03-voice.md#024-arabic-diacritics"
+  },
+  {
+    "id": "025-delivery-takes",
+    "name_ar": "توليد أداء بديل",
+    "track": "03-voice",
+    "path": "03-voice.md#025-delivery-takes"
+  },
+  {
+    "id": "026-dubbing-timing",
+    "name_ar": "دبلجة على التوقيت",
+    "track": "03-voice",
+    "path": "03-voice.md#026-dubbing-timing"
+  },
+  {
+    "id": "027-voice-permissions",
+    "name_ar": "توثيق إذن استخدام الصوت",
+    "track": "03-voice",
+    "path": "03-voice.md#027-voice-permissions"
+  },
+  {
+    "id": "028-room-test",
+    "name_ar": "اختبار ضجيج غرفة التسجيل",
+    "track": "04-recording",
+    "path": "04-recording.md#028-room-test"
+  },
+  {
+    "id": "029-mic-placement",
+    "name_ar": "وضع الميكروفون",
+    "track": "04-recording",
+    "path": "04-recording.md#029-mic-placement"
+  },
+  {
+    "id": "030-recording-level",
+    "name_ar": "ضبط مستوى التسجيل",
+    "track": "04-recording",
+    "path": "04-recording.md#030-recording-level"
+  },
+  {
+    "id": "031-take-logging",
+    "name_ar": "تسجيل أداء متعدد",
+    "track": "04-recording",
+    "path": "04-recording.md#031-take-logging"
+  },
+  {
+    "id": "032-room-tone",
+    "name_ar": "التقاط نغمة المكان",
+    "track": "04-recording",
+    "path": "04-recording.md#032-room-tone"
+  },
+  {
+    "id": "033-interview-sync",
+    "name_ar": "مزامنة مقابلة مسجلة",
+    "track": "04-recording",
+    "path": "04-recording.md#033-interview-sync"
+  },
+  {
+    "id": "034-screen-capture",
+    "name_ar": "تسجيل شروحات الشاشة",
+    "track": "04-recording",
+    "path": "04-recording.md#034-screen-capture"
+  },
+  {
+    "id": "035-camera-exposure",
+    "name_ar": "تثبيت التعريض والتوازن اللوني",
+    "track": "04-recording",
+    "path": "04-recording.md#035-camera-exposure"
+  },
+  {
+    "id": "036-pickup-recording",
+    "name_ar": "إعادة تسجيل جملة مفردة",
+    "track": "04-recording",
+    "path": "04-recording.md#036-pickup-recording"
+  },
+  {
+    "id": "037-audio-trim",
+    "name_ar": "قص الفراغ وأخطاء القراءة",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#037-audio-trim"
+  },
+  {
+    "id": "038-noise-reduction",
+    "name_ar": "تقليل الضجيج بحذر",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#038-noise-reduction"
+  },
+  {
+    "id": "039-speech-eq",
+    "name_ar": "موازنة ترددات الكلام",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#039-speech-eq"
+  },
+  {
+    "id": "040-de-essing",
+    "name_ar": "تخفيف حدّة السين",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#040-de-essing"
+  },
+  {
+    "id": "041-speech-compression",
+    "name_ar": "تقليل فروق مستوى الكلام",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#041-speech-compression"
+  },
+  {
+    "id": "042-music-ducking",
+    "name_ar": "خفض الموسيقى تحت الكلام",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#042-music-ducking"
+  },
+  {
+    "id": "043-sound-effects",
+    "name_ar": "اختيار المؤثرات الصوتية",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#043-sound-effects"
+  },
+  {
+    "id": "044-loudness-check",
+    "name_ar": "قياس جهارة النسخة النهائية",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#044-loudness-check"
+  },
+  {
+    "id": "045-mono-check",
+    "name_ar": "فحص المزج على قناة واحدة",
+    "track": "05-audio-post",
+    "path": "05-audio-post.md#045-mono-check"
+  },
+  {
+    "id": "046-storyboard",
+    "name_ar": "رسم لوحة المشاهد",
+    "track": "06-visuals",
+    "path": "06-visuals.md#046-storyboard"
+  },
+  {
+    "id": "047-broll-selection",
+    "name_ar": "اختيار لقطات داعمة",
+    "track": "06-visuals",
+    "path": "06-visuals.md#047-broll-selection"
+  },
+  {
+    "id": "048-stock-rights",
+    "name_ar": "فحص ترخيص لقطات المخزون",
+    "track": "06-visuals",
+    "path": "06-visuals.md#048-stock-rights"
+  },
+  {
+    "id": "049-image-prompt",
+    "name_ar": "وصف صورة توليدية",
+    "track": "06-visuals",
+    "path": "06-visuals.md#049-image-prompt"
+  },
+  {
+    "id": "050-visual-consistency",
+    "name_ar": "توحيد مظهر مشاهد مولّدة",
+    "track": "06-visuals",
+    "path": "06-visuals.md#050-visual-consistency"
+  },
+  {
+    "id": "051-reframe-vertical",
+    "name_ar": "إعادة تأطير فيديو رأسي",
+    "track": "06-visuals",
+    "path": "06-visuals.md#051-reframe-vertical"
+  },
+  {
+    "id": "052-safe-zones",
+    "name_ar": "مراجعة هوامش واجهة المنصة",
+    "track": "06-visuals",
+    "path": "06-visuals.md#052-safe-zones"
+  },
+  {
+    "id": "053-data-visual",
+    "name_ar": "رسم بيانات داخل الفيديو",
+    "track": "06-visuals",
+    "path": "06-visuals.md#053-data-visual"
+  },
+  {
+    "id": "054-redaction",
+    "name_ar": "إخفاء معلومات في الصورة",
+    "track": "06-visuals",
+    "path": "06-visuals.md#054-redaction"
+  },
+  {
+    "id": "055-rough-cut",
+    "name_ar": "بناء أول مونتاج",
+    "track": "07-editing",
+    "path": "07-editing.md#055-rough-cut"
+  },
+  {
+    "id": "056-j-l-cuts",
+    "name_ar": "وصل الصورة والصوت بتداخل",
+    "track": "07-editing",
+    "path": "07-editing.md#056-j-l-cuts"
+  },
+  {
+    "id": "057-pace-review",
+    "name_ar": "مراجعة إيقاع الفيديو",
+    "track": "07-editing",
+    "path": "07-editing.md#057-pace-review"
+  },
+  {
+    "id": "058-multicam-cut",
+    "name_ar": "مونتاج أكثر من كاميرا",
+    "track": "07-editing",
+    "path": "07-editing.md#058-multicam-cut"
+  },
+  {
+    "id": "059-match-cut",
+    "name_ar": "تنفيذ قطع متطابق",
+    "track": "07-editing",
+    "path": "07-editing.md#059-match-cut"
+  },
+  {
+    "id": "060-speed-change",
+    "name_ar": "تعديل سرعة اللقطة",
+    "track": "07-editing",
+    "path": "07-editing.md#060-speed-change"
+  },
+  {
+    "id": "061-color-match",
+    "name_ar": "مطابقة ألوان لقطتين",
+    "track": "07-editing",
+    "path": "07-editing.md#061-color-match"
+  },
+  {
+    "id": "062-title-cards",
+    "name_ar": "تصميم بطاقة عنوان",
+    "track": "07-editing",
+    "path": "07-editing.md#062-title-cards"
+  },
+  {
+    "id": "063-timeline-lock",
+    "name_ar": "قفل النسخة للمراجعة",
+    "track": "07-editing",
+    "path": "07-editing.md#063-timeline-lock"
+  },
+  {
+    "id": "064-transcript-cleanup",
+    "name_ar": "تنظيف تفريغ آلي",
+    "track": "08-captions",
+    "path": "08-captions.md#064-transcript-cleanup"
+  },
+  {
+    "id": "065-caption-segmentation",
+    "name_ar": "تقسيم الترجمة المكتوبة",
+    "track": "08-captions",
+    "path": "08-captions.md#065-caption-segmentation"
+  },
+  {
+    "id": "066-srt-export",
+    "name_ar": "تصدير ملف SRT",
+    "track": "08-captions",
+    "path": "08-captions.md#066-srt-export"
+  },
+  {
+    "id": "067-vtt-export",
+    "name_ar": "تصدير ملف WebVTT",
+    "track": "08-captions",
+    "path": "08-captions.md#067-vtt-export"
+  },
+  {
+    "id": "068-rtl-caption-test",
+    "name_ar": "اختبار اتجاه العربية",
+    "track": "08-captions",
+    "path": "08-captions.md#068-rtl-caption-test"
+  },
+  {
+    "id": "069-speaker-labels",
+    "name_ar": "تعريف المتحدثين في الترجمة",
+    "track": "08-captions",
+    "path": "08-captions.md#069-speaker-labels"
+  },
+  {
+    "id": "070-sound-captions",
+    "name_ar": "وصف الأصوات المهمة للمعنى",
+    "track": "08-captions",
+    "path": "08-captions.md#070-sound-captions"
+  },
+  {
+    "id": "071-audio-description",
+    "name_ar": "كتابة وصف صوتي",
+    "track": "08-captions",
+    "path": "08-captions.md#071-audio-description"
+  },
+  {
+    "id": "072-caption-burnin",
+    "name_ar": "دمج الترجمة داخل الصورة",
+    "track": "08-captions",
+    "path": "08-captions.md#072-caption-burnin"
+  },
+  {
+    "id": "073-media-probe",
+    "name_ar": "استخراج مواصفات الوسائط",
+    "track": "09-automation",
+    "path": "09-automation.md#073-media-probe"
+  },
+  {
+    "id": "074-proxy-workflow",
+    "name_ar": "إنشاء نسخ خفيفة للمونتاج",
+    "track": "09-automation",
+    "path": "09-automation.md#074-proxy-workflow"
+  },
+  {
+    "id": "075-concat-clips",
+    "name_ar": "دمج مقاطع متوافقة",
+    "track": "09-automation",
+    "path": "09-automation.md#075-concat-clips"
+  },
+  {
+    "id": "076-batch-rename",
+    "name_ar": "إعادة تسمية ملفات بشكل جماعي",
+    "track": "09-automation",
+    "path": "09-automation.md#076-batch-rename"
+  },
+  {
+    "id": "077-timecode-split",
+    "name_ar": "اقتطاع مقاطع بتوقيتات موثقة",
+    "track": "09-automation",
+    "path": "09-automation.md#077-timecode-split"
+  },
+  {
+    "id": "078-manifest-build",
+    "name_ar": "إعداد بيان إنتاج قابل للتكرار",
+    "track": "09-automation",
+    "path": "09-automation.md#078-manifest-build"
+  },
+  {
+    "id": "079-render-presets",
+    "name_ar": "بناء إعدادات تصدير قابلة للتكرار",
+    "track": "09-automation",
+    "path": "09-automation.md#079-render-presets"
+  },
+  {
+    "id": "080-silence-review",
+    "name_ar": "تحديد فترات الصمت بالمساعدة الآلية",
+    "track": "09-automation",
+    "path": "09-automation.md#080-silence-review"
+  },
+  {
+    "id": "081-audio-render",
+    "name_ar": "دمج تعليق مع خلفية",
+    "track": "09-automation",
+    "path": "09-automation.md#081-audio-render"
+  },
+  {
+    "id": "082-master-export",
+    "name_ar": "تصدير نسخة رئيسية",
+    "track": "10-delivery",
+    "path": "10-delivery.md#082-master-export"
+  },
+  {
+    "id": "083-platform-copy",
+    "name_ar": "تصدير نسخة لكل منصة",
+    "track": "10-delivery",
+    "path": "10-delivery.md#083-platform-copy"
+  },
+  {
+    "id": "084-poster-frame",
+    "name_ar": "اختيار إطار الغلاف",
+    "track": "10-delivery",
+    "path": "10-delivery.md#084-poster-frame"
+  },
+  {
+    "id": "085-metadata-writeup",
+    "name_ar": "كتابة عنوان ووصف",
+    "track": "10-delivery",
+    "path": "10-delivery.md#085-metadata-writeup"
+  },
+  {
+    "id": "086-chapter-table",
+    "name_ar": "كتابة فصول الفيديو",
+    "track": "10-delivery",
+    "path": "10-delivery.md#086-chapter-table"
+  },
+  {
+    "id": "087-publish-visibility",
+    "name_ar": "ضبط ظهور الفيديو",
+    "track": "10-delivery",
+    "path": "10-delivery.md#087-publish-visibility"
+  },
+  {
+    "id": "088-publish-captions",
+    "name_ar": "إرفاق الترجمة بالوجهة",
+    "track": "10-delivery",
+    "path": "10-delivery.md#088-publish-captions"
+  },
+  {
+    "id": "089-release-checklist",
+    "name_ar": "مراجعة الإصدار قبل إرساله",
+    "track": "10-delivery",
+    "path": "10-delivery.md#089-release-checklist"
+  },
+  {
+    "id": "090-post-release-verification",
+    "name_ar": "التحقق بعد النشر",
+    "track": "10-delivery",
+    "path": "10-delivery.md#090-post-release-verification"
+  },
+  {
+    "id": "091-av-sync-qc",
+    "name_ar": "فحص تطابق الصوت والصورة",
+    "track": "11-quality",
+    "path": "11-quality.md#091-av-sync-qc"
+  },
+  {
+    "id": "092-start-end-qc",
+    "name_ar": "فحص طرفي الملف",
+    "track": "11-quality",
+    "path": "11-quality.md#092-start-end-qc"
+  },
+  {
+    "id": "093-cross-device-qc",
+    "name_ar": "الفحص على أجهزة مختلفة",
+    "track": "11-quality",
+    "path": "11-quality.md#093-cross-device-qc"
+  },
+  {
+    "id": "094-frame-artifact-qc",
+    "name_ar": "كشف عيوب الحركة والضغط",
+    "track": "11-quality",
+    "path": "11-quality.md#094-frame-artifact-qc"
+  },
+  {
+    "id": "095-reading-time-qc",
+    "name_ar": "قياس وقت قراءة النص المرئي",
+    "track": "11-quality",
+    "path": "11-quality.md#095-reading-time-qc"
+  },
+  {
+    "id": "096-subtitle-qc",
+    "name_ar": "مطابقة الترجمة للصوت",
+    "track": "11-quality",
+    "path": "11-quality.md#096-subtitle-qc"
+  },
+  {
+    "id": "097-fact-qc",
+    "name_ar": "مراجعة الحقائق في النسخة النهائية",
+    "track": "11-quality",
+    "path": "11-quality.md#097-fact-qc"
+  },
+  {
+    "id": "098-rights-qc",
+    "name_ar": "مراجعة سلسلة الحقوق",
+    "track": "11-quality",
+    "path": "11-quality.md#098-rights-qc"
+  },
+  {
+    "id": "099-render-integrity",
+    "name_ar": "فحص سلامة الملف",
+    "track": "11-quality",
+    "path": "11-quality.md#099-render-integrity"
+  },
+  {
+    "id": "100-folder-layout",
+    "name_ar": "تنظيم مجلدات المشروع",
+    "track": "12-operations",
+    "path": "12-operations.md#100-folder-layout"
+  },
+  {
+    "id": "101-version-naming",
+    "name_ar": "ترقيم إصدارات العمل",
+    "track": "12-operations",
+    "path": "12-operations.md#101-version-naming"
+  },
+  {
+    "id": "102-feedback-triage",
+    "name_ar": "فرز ملاحظات المراجعة",
+    "track": "12-operations",
+    "path": "12-operations.md#102-feedback-triage"
+  },
+  {
+    "id": "103-asset-backup",
+    "name_ar": "نسخ احتياطي للأصول",
+    "track": "12-operations",
+    "path": "12-operations.md#103-asset-backup"
+  },
+  {
+    "id": "104-handoff-package",
+    "name_ar": "إعداد حزمة تسليم",
+    "track": "12-operations",
+    "path": "12-operations.md#104-handoff-package"
+  },
+  {
+    "id": "105-accessibility-review",
+    "name_ar": "فحص بدائل الوصول",
+    "track": "12-operations",
+    "path": "12-operations.md#105-accessibility-review"
+  },
+  {
+    "id": "106-thumbnail-ab-plan",
+    "name_ar": "تصميم اختبار غلافين",
+    "track": "12-operations",
+    "path": "12-operations.md#106-thumbnail-ab-plan"
+  },
+  {
+    "id": "107-retention-review",
+    "name_ar": "قراءة منحنى الاحتفاظ",
+    "track": "12-operations",
+    "path": "12-operations.md#107-retention-review"
+  },
+  {
+    "id": "108-production-retro",
+    "name_ar": "مراجعة ما بعد الإنتاج",
+    "track": "12-operations",
+    "path": "12-operations.md#108-production-retro"
+  }
+]
